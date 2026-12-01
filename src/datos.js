@@ -1,0 +1,58 @@
+export const productos = [
+  {
+    id: 1,
+    nombre: "Cuaderno A5",
+    precio: 2.5,
+    stock: 12,
+    categoria: "Papelería",
+  },
+  {
+    id: 2,
+    nombre: "Bolígrafos pack 10",
+    precio: 4.0,
+    stock: 20,
+    categoria: "Papelería",
+  },
+  {
+    id: 3,
+    nombre: "Mochila escolar",
+    precio: 24.9,
+    stock: 5,
+    categoria: "Accesorios",
+  },
+  {
+    id: 4,
+    nombre: "Calculadora científica",
+    precio: 15.5,
+    stock: 0,
+    categoria: "Tecnología",
+  },
+  {
+    id: 5,
+    nombre: "Auriculares",
+    precio: 12.0,
+    stock: 3,
+    categoria: "Tecnología",
+  },
+  {
+    id: 6,
+    nombre: "Botella reutilizable",
+    precio: 8.75,
+    stock: 7,
+    categoria: "Accesorios",
+  },
+  {
+    id: 7,
+    nombre: "Pegatinas",
+    precio: 1.5,
+    stock: 40,
+    categoria: "Papelería",
+  },
+  {
+    id: 8,
+    nombre: "Pendrive 32 GB",
+    precio: 9.9,
+    stock: 2,
+    categoria: "Tecnología",
+  },
+];
